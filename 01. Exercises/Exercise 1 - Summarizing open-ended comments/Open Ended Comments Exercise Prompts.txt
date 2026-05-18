@@ -1,0 +1,95 @@
+Step 1:
+Hello, can you help me analyze some data?
+
+
+Step 2:
+Read the file “employee_survey_responses.csv
+
+
+Step 3:
+Please analyze the file and provide: 1. A count of total responses 2. Average response length in number of words. Show me the first 10 responses from the file so I can understand the data structure.
+
+
+Step 4:
+Analyze the employee comments and perform the following tasks: 
+ 
+1. Theme Identification & Categorization: Identify the main themes present in the comments and create clear, descriptive category names for each theme. 
+ 
+2. Quantitative Analysis: Count and report how many comments fall into each category, including the percentage distribution. 
+ 
+3. Representative Examples: For each category, provide 3-5 representative comment excerpts that best illustrate that theme. 
+ 
+4. Overlap Analysis: Identify comments that span multiple themes and create a separate section showing: 
+  - Which theme combinations occur most frequently 
+  - Specific examples of comments with overlapping themes 
+  - A visualization (if possible) showing theme intersections
+
+
+Step 5:
+1. Sentiment Classification: Categorize each comment as positive, negative, or neutral using clear criteria: 
+  - Positive: Expresses satisfaction, appreciation, or optimism 
+  - Negative: Expresses dissatisfaction, frustration, or concern 
+  - Neutral: Factual statements without clear emotional valence or mixed sentiment 
+ 
+2. Quantitative Summary: Provide: 
+  - Total count and percentage for each sentiment category 
+  - Sentiment distribution visualization (if possible) 
+ 
+3. Representative Examples: For each sentiment category, include: 
+  - 3-5 representative comment excerpts 
+  - Brief explanation of why each was classified in that category 
+  - Any notable patterns within each sentiment group 
+ 
+5. Nuanced Insights: 
+  - Identify mixed-sentiment comments that contain both positive and negative elements 
+  - Flag any particularly strong outliers (extremely positive or negative) 
+  - Note any sentiment patterns by topic or theme (if themes are identifiable) 
+
+
+Step 6:
+
+Create a comprehensive executive summary report analyzing the survey feedback data with the following components: 
+
+1. Sentiment Analysis Overview 
+
+Calculate overall sentiment distribution (positive, neutral, negative) with percentages 
+
+Include sentiment trends or patterns if applicable 
+
+2. Thematic Analysis 
+
+Identify and rank the top 5 recurring themes from respondent feedback 
+
+Provide 2-3 representative quotes for each theme to illustrate key points 
+
+Include the frequency or prevalence of each theme 
+
+3. Critical Issues Assessment 
+
+Highlight concerns requiring immediate attention, ranked by severity and urgency 
+
+Explain the potential impact if these issues remain unaddressed 
+
+4. Strengths and Positive Findings 
+
+Identify what's working well based on positive feedback 
+
+Recommend strategies to maintain and amplify these strengths 
+
+Note any best practices worth scaling across the organization 
+
+5. Actionable Recommendations 
+
+Provide 5 specific, evidence-based recommendations for the HR leadership team 
+
+Prioritize by: (a) urgency, (b) potential impact, and (c) feasibility 
+
+For each recommendation, include: 
+
+Clear action steps 
+
+Suggested timeline for implementation 
+
+Key stakeholders or owners 
+
+Format: Present findings in a clear, executive-friendly format with data visualizations where appropriate (charts for sentiment distribution, theme frequency, etc.). Keep the summary concise yet comprehensive, suitable for senior leadership review.
